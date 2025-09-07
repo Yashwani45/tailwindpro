@@ -1,0 +1,96 @@
+/*! tailwindcss v4.1.11 | MIT License | https://tailwindcss.com */
+
+.card_btn{
+  @apply w-full px-9 py-3 bg-black rounded-md capitalize font-bold hover:bg:color-orange ease-in duration-200;
+}
+@layer properties;
+.absolute {
+  position: absolute;
+}
+.container {
+  width: 100%;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.hidden {
+  display: none;
+}
+.h-\[100\] {
+  height: 100;
+}
+.h-\[100vh\] {
+  height: 100vh;
+}
+.h-full {
+  height: 100%;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.capitalize {
+  text-transform: capitalize;
+}
+.duration-200 {
+  --tw-duration: 200ms;
+  transition-duration: 200ms;
+}
+.hover\:opacity-80 {
+  &:hover {
+    @media (hover: hover) {
+      opacity: 80%;
+    }
+  }
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-duration: initial;
+    }
+  }
+}
+@tailwind base;
+@tailwind component;
+@tailwind utilities;
+.btn{
+  @apply bg-orange-500 px-9 py-3 rounded-md capitalize font-bold hover:opacity-80 ease-in duration-200";
+}
+
+
+.user-text {
+  display: none;
+}
+.user-text.active-text {
+  display: block;
+}
+
+.user-pic.active-pic {
+  border: 2px solid rgb(238, 43, 8);
+}
+.card{
+  perspective: 1000px;
+}
+.front,
+.back{
+ backface-visibility: hidden;
+ transition: all 0.4s ease;
+}
+.front{
+  overflow: hidden;
+}
